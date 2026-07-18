@@ -1,16 +1,25 @@
-## Hi there 👋
-
-<!--
-**Jesusosaj/Jesusosaj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hola, soy Jesús Sosa 👋
+ 
+**Desarrollador de Software**
+ 
+Especialista en Backend, capaz de moverme por todo el stack cuando se necesita.
+ 
+📎 Portfolio: [jesussosa.vercel.app](https://jesussosa.vercel.app/)
+💼 LinkedIn: [in/jesusjsosa](https://www.linkedin.com/in/jesusjsosa/)
+ 
+## 🛠️ Stack
+ 
+**Backend**
+`.NET` `C#` `Java Spring Boot`
+ 
+**Frontend**
+`Angular` `React` `Flutter`
+ 
+**Base de Datos**
+`SQL Server` `PostgreSQL` `PL/SQL`
+ 
+**DevOps y nube**
+`Docker` `Kubernetes` `Azure DevOps`
+ 
+**Otros**
+`Jasper Reports` `Git`
